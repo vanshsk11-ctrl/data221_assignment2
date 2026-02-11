@@ -21,5 +21,5 @@ average_grade = filtered_student_data['grade'].mean()
 #Saves data to a new csv file
 filtered_student_data.to_csv('high_engagement.csv', index=False)
 
-#Displayes the average grade and the amount of students that qualified
-print(f"The average grade is {average_grade}/20 for the {amount_of_students} students who were qualified for high engagement.")
+#Displays the average grade and the amount of students that qualified
+print(f"The average grade is {average_grade:.2f}/20 for the {amount_of_students} students who were qualified for high engagement.")
